@@ -6,8 +6,7 @@ An interactive Business Intelligence (BI) tool developed to simulate and analyze
 
 
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_svg.svg)]
-## https://2025-turkey-net-salary-and-tax-calculator-v2.streamlit.app/
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_svg.svg)] https://2025-turkey-net-salary-and-tax-calculator-v2.streamlit.app/
 
 
 
@@ -82,5 +81,6 @@ As of 2025, Turkey's progressive tax brackets and minimum wage exemptions requir
 
 
 &nbsp;	
+
 
 
